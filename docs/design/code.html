@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-fixed": "#e3e2e2",
+                        "error": "#ffb4ab",
+                        "on-tertiary-container": "#6a6360",
+                        "surface-dim": "#141313",
+                        "on-tertiary-fixed-variant": "#4b4643",
+                        "on-error": "#690005",
+                        "tertiary": "#ffffff",
+                        "secondary-container": "#464747",
+                        "inverse-primary": "#5d5f5f",
+                        "on-tertiary": "#342f2d",
+                        "surface-container-low": "#1c1b1b",
+                        "surface-bright": "#3a3939",
+                        "tertiary-fixed": "#eae1dd",
+                        "inverse-surface": "#e5e2e1",
+                        "background": "#141313",
+                        "error-container": "#93000a",
+                        "surface-container-highest": "#353434",
+                        "on-background": "#e5e2e1",
+                        "secondary-fixed-dim": "#c7c6c6",
+                        "surface-container": "#201f1f",
+                        "on-primary-container": "#636565",
+                        "secondary": "#c7c6c6",
+                        "on-primary-fixed": "#1a1c1c",
+                        "on-secondary-fixed-variant": "#464747",
+                        "outline": "#8e9192",
+                        "on-secondary-fixed": "#1b1c1c",
+                        "surface-container-high": "#2a2a2a",
+                        "surface-variant": "#353434",
+                        "primary-fixed-dim": "#c6c6c7",
+                        "primary-container": "#e2e2e2",
+                        "inverse-on-surface": "#313030",
+                        "surface": "#141313",
+                        "tertiary-container": "#eae1dd",
+                        "on-error-container": "#ffdad6",
+                        "on-tertiary-fixed": "#1f1b19",
+                        "on-primary": "#2f3131",
+                        "tertiary-fixed-dim": "#cec5c1",
+                        "primary": "#ffffff",
+                        "on-secondary": "#303031",
+                        "outline-variant": "#444748",
+                        "on-surface-variant": "#c4c7c8",
+                        "on-surface": "#e5e2e1",
+                        "surface-container-lowest": "#0e0e0e",
+                        "on-primary-fixed-variant": "#454747",
+                        "on-secondary-container": "#b5b5b5",
+                        "surface-tint": "#c6c6c7",
+                        "primary-fixed": "#e2e2e2"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px",
+                        "card": "28px",
+                        "button": "20px"
+                    },
+                    "spacing": {
+                        "xs": "4px",
+                        "sm": "8px",
+                        "xl": "40px",
+                        "md": "16px",
+                        "section": "64px",
+                        "lg": "24px"
+                    },
+                    "fontFamily": {
+                        "body": ["Inter"],
+                        "time-data": ["JetBrains Mono"],
+                        "time-display": ["JetBrains Mono"],
+                        "label": ["Inter"],
+                        "h1": ["Inter"]
+                    },
+                    "fontSize": {
+                        "body": ["14px", {"lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "400"}],
+                        "time-data": ["14px", {"lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "400"}],
+                        "time-display": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.04em", "fontWeight": "500"}],
+                        "label": ["12px", {"lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500"}],
+                        "h1": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.02em", "fontWeight": "600"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            background-color: #0F0F0F;
+            color: #e5e2e1;
+        }
+        .custom-card {
+            background-color: #1A1A1A;
+        }
+        .pulse-dot {
+            width: 8px;
+            height: 8px;
+            background-color: #4ADE80;
+            border-radius: 50%;
+            display: inline-block;
+            margin-right: 8px;
+            box-shadow: 0 0 0 rgba(74, 222, 128, 0.4);
+        }
+    </style>
+</head>
+<body class="font-body selection:bg-primary-fixed-dim selection:text-on-primary-fixed">
+<main class="max-w-[860px] mx-auto px-lg py-xl space-y-md">
+<!-- Header Section -->
+<header class="flex justify-between items-center h-16 border-b border-outline-variant">
+<h1 class="font-h1 text-h1 font-semibold text-primary">TimesDev</h1>
+<span class="font-time-data text-time-data text-on-surface-variant">Oct 24, 2023</span>
+</header>
+<!-- Current Session Card -->
+<section class="custom-card rounded-[28px] p-[20px] border-none shadow-none">
+<div class="flex flex-col gap-md">
+<!-- Top: Status and Category Badge -->
+<div class="flex flex-col gap-sm">
+<div class="flex items-center gap-2">
+<span class="pulse-dot !m-0"></span>
+<span class="font-label uppercase text-[11px] tracking-[0.1em] text-[#888888] font-medium">EN COURS</span>
+</div>
+<div class="inline-flex w-fit px-md py-1 bg-[#4ADE80] text-[#0F0F0F] rounded-full font-label text-[11px] uppercase tracking-wider font-bold">
+            Code
+        </div>
+</div>
+<!-- Center: Time and Project -->
+<div class="flex flex-col items-center py-4">
+<div class="font-time-display text-[1.5rem] font-bold text-[#F0F0F0] tracking-tight">1h 42m</div>
+<div class="font-time-data text-[13px] text-[#888888]">~/projects/timesdev</div>
+</div>
+<!-- Bottom Right: Start Time -->
+<div class="flex justify-end pt-2">
+<span class="font-time-data text-[12px] text-[#888888]">Depuis 09:14</span>
+</div>
+</div>
+</section>
+<!-- History & Analytics Card -->
+<section class="custom-card rounded-[28px] p-[20px] space-y-xl">
+<!-- Filter Tabs -->
+<div class="flex gap-sm overflow-x-auto pb-xs"><button class="px-[14px] py-[6px] bg-[#F0F0F0] text-[#0F0F0F] rounded-full font-label text-[12px] transition-transform active:scale-95">Aujourd'hui</button>
+<button class="px-[14px] py-[6px] bg-[#242424] text-[#888888] rounded-full font-label text-[12px] hover:text-[#F0F0F0] transition-colors">7 jours</button>
+<button class="px-[14px] py-[6px] bg-[#242424] text-[#888888] rounded-full font-label text-[12px] hover:text-[#F0F0F0] transition-colors">30 jours</button>
+<button class="px-[14px] py-[6px] bg-[#242424] text-[#888888] rounded-full font-label text-[12px] hover:text-[#F0F0F0] transition-colors">Personnalisé</button></div>
+<!-- Visualizer/Chart Area -->
+<div class="space-y-lg"><div class="bg-[#242424] rounded-[16px] p-lg flex gap-md">
+<!-- Y-Axis -->
+<div class="flex flex-col justify-between text-[10px] font-time-data text-[#888888] pb-8">
+<span>8h</span>
+<span>4h</span>
+<span>0h</span>
+</div>
+<div class="flex-1 flex items-end gap-md h-48">
+<!-- Monday -->
+<div class="flex-1 flex flex-col items-center gap-sm group relative"><div class="absolute -top-32 left-1/2 -translate-x-1/2 bg-[#242424] p-[12px] rounded-[16px] z-50 opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none w-48 space-y-2">
+<div class="flex justify-between items-center">
+<span class="px-2 py-0.5 bg-[#4ADE80] text-[#0F0F0F] rounded-full font-label text-[10px] uppercase font-bold">Code</span>
+<span class="font-time-data font-bold text-primary text-[12px]">4h 15m</span>
+</div>
+<div class="space-y-0.5">
+<div class="font-time-data text-[#888888] text-[11px]">~/projects/timesdev</div>
+<div class="font-body text-[#888888] text-[10px]">Monday, 10:00 - 14:15</div>
+</div>
+</div>
+<div class="w-full flex flex-col-reverse rounded-lg overflow-hidden h-32 bg-[#333333]">
+<div class="h-[60%] bg-[#4ADE80]"></div>
+<div class="h-[20%] bg-[#60A5FA]"></div>
+<div class="h-[10%] bg-[#A78BFA]"></div>
+</div>
+<span class="font-time-data text-[11px] text-[#888888]">Mon</span>
+</div>
+<!-- Tuesday -->
+<div class="flex-1 flex flex-col items-center gap-sm group relative">
+<div class="absolute -top-32 left-1/2 -translate-x-1/2 bg-[#242424] p-[12px] rounded-[16px] z-50 opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none w-48 space-y-2">
+<div class="flex justify-between items-center">
+<span class="px-2 py-0.5 bg-[#4ADE80] text-[#0F0F0F] rounded-full font-label text-[10px] uppercase font-bold">Code</span>
+<span class="font-time-data font-bold text-primary text-[12px]">5h 20m</span>
+</div>
+<div class="space-y-0.5">
+<div class="font-time-data text-[#888888] text-[11px]">~/projects/timesdev</div>
+<div class="font-body text-[#888888] text-[10px]">Tuesday, 09:00 - 14:20</div>
+</div>
+</div>
+<div class="w-full flex flex-col-reverse rounded-lg overflow-hidden h-40 bg-[#333333]">
+<div class="h-[75%] bg-[#4ADE80]"></div>
+<div class="h-[15%] bg-[#60A5FA]"></div>
+<div class="h-[5%] bg-[#FACC15]"></div>
+</div>
+<span class="font-time-data text-[11px] text-[#F0F0F0]">Tue</span>
+</div>
+<!-- Wednesday -->
+<div class="flex-1 flex flex-col items-center gap-sm">
+<div class="w-full flex flex-col-reverse rounded-lg overflow-hidden h-28 bg-[#333333]">
+<div class="h-[40%] bg-[#4ADE80]"></div>
+<div class="h-[30%] bg-[#555555]"></div>
+<div class="h-[20%] bg-[#60A5FA]"></div>
+</div>
+<span class="font-time-data text-[11px] text-[#888888]">Wed</span>
+</div>
+<!-- Thursday -->
+<div class="flex-1 flex flex-col items-center gap-sm relative group"><div class="absolute -top-32 left-1/2 -translate-x-1/2 bg-[#242424] p-[12px] rounded-[16px] z-50 opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none w-48 space-y-2">
+<div class="flex justify-between items-center">
+<span class="px-2 py-0.5 bg-[#4ADE80] text-[#0F0F0F] rounded-full font-label text-[10px] uppercase font-bold">Code</span>
+<span class="font-time-data font-bold text-primary text-[12px]">2h 45m</span>
+</div>
+<div class="space-y-0.5">
+<div class="font-time-data text-[#888888] text-[11px]">~/projects/timesdev</div>
+<div class="font-body text-[#888888] text-[10px]">Wednesday, 09:30 - 12:15</div>
+</div>
+</div>
+<div class="w-full flex flex-col-reverse rounded-lg overflow-hidden h-36 bg-[#333333]">
+<div class="h-[65%] bg-[#4ADE80]"></div>
+<div class="h-[10%] bg-[#A78BFA]"></div>
+<div class="h-[15%] bg-[#60A5FA]"></div>
+</div>
+<span class="font-time-data text-[11px] text-[#888888]">Thu</span>
+</div>
+<!-- Friday -->
+<div class="flex-1 flex flex-col items-center gap-sm relative group"><div class="absolute -top-32 left-1/2 -translate-x-1/2 bg-[#242424] p-[12px] rounded-[16px] z-50 opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none w-48 space-y-2">
+<div class="flex justify-between items-center">
+<span class="px-2 py-0.5 bg-[#4ADE80] text-[#0F0F0F] rounded-full font-label text-[10px] uppercase font-bold">Code</span>
+<span class="font-time-data font-bold text-primary text-[12px]">3h 20m</span>
+</div>
+<div class="space-y-0.5">
+<div class="font-time-data text-[#888888] text-[11px]">~/projects/timesdev</div>
+<div class="font-body text-[#888888] text-[10px]">Friday, 09:00 - 12:20</div>
+</div>
+</div><div class="absolute -top-32 left-1/2 -translate-x-1/2 bg-[#242424] p-[12px] rounded-[16px] z-50 opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none w-48 space-y-2">
+<div class="flex justify-between items-center">
+<span class="px-2 py-0.5 bg-[#4ADE80] text-[#0F0F0F] rounded-full font-label text-[10px] uppercase font-bold">Code</span>
+<span class="font-time-data font-bold text-primary text-[12px]">4h 40m</span>
+</div>
+<div class="space-y-0.5">
+<div class="font-time-data text-[#888888] text-[11px]">~/projects/timesdev</div>
+<div class="font-body text-[#888888] text-[10px]">Thursday, 09:00 - 13:40</div>
+</div>
+</div>
+<div class="w-full flex flex-col-reverse rounded-lg overflow-hidden h-24 bg-[#333333]">
+<div class="h-[80%] bg-[#4ADE80]"></div>
+<div class="h-[10%] bg-[#FACC15]"></div>
+</div>
+<span class="font-time-data text-[11px] text-[#888888]">Fri</span>
+</div>
+</div>
+</div>
+<!-- Legend Row -->
+<div class="flex flex-wrap gap-md pt-md">
+<div class="flex items-center gap-2">
+<span class="w-3 h-3 rounded-full bg-[#4ADE80]"></span>
+<span class="font-label text-[12px] text-[#888888]">Code</span>
+<span class="font-time-data text-[12px] text-[#F0F0F0]">5h 20m</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="w-3 h-3 rounded-full bg-[#60A5FA]"></span>
+<span class="font-label text-[12px] text-[#888888]">Web</span>
+<span class="font-time-data text-[12px] text-[#F0F0F0]">1h 15m</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="w-3 h-3 rounded-full bg-[#A78BFA]"></span>
+<span class="font-label text-[12px] text-[#888888]">Comm</span>
+<span class="font-time-data text-[12px] text-[#F0F0F0]">45m</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="w-3 h-3 rounded-full bg-[#555555]"></span>
+<span class="font-label text-[12px] text-[#888888]">Inactive</span>
+<span class="font-time-data text-[12px] text-[#F0F0F0]">2h 10m</span>
+</div>
+</div></div>
+</section>
+<!-- Tasks Placeholder / Detailed Entry Row -->
+<section class="space-y-sm">
+<h2 class="font-label text-label text-on-surface-variant uppercase px-sm">Recent Entries</h2>
+<div class="custom-card rounded-card overflow-hidden">
+<div class="flex items-center justify-between p-lg border-b border-outline-variant/30">
+<span class="font-body text-body text-on-surface">Refactor Tailwind config</span>
+<span class="font-time-data text-time-data text-primary">01:12:00</span>
+</div>
+<div class="flex items-center justify-between p-lg border-b border-outline-variant/30">
+<span class="font-body text-body text-on-surface">Fix responsive navigation shell</span>
+<span class="font-time-data text-time-data text-primary">00:45:30</span>
+</div>
+<div class="flex items-center justify-between p-lg">
+<span class="font-body text-body text-on-surface">Documentation update</span>
+<span class="font-time-data text-time-data text-primary">00:20:15</span>
+</div>
+</div>
+</section>
+</main>
+</body></html>

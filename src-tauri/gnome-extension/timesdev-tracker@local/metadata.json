@@ -1,0 +1,7 @@
+{
+  "uuid": "timesdev-tracker@local",
+  "name": "TimesDev Tracker",
+  "description": "Expose the focused GNOME Wayland application to the local TimesDev desktop app.",
+  "shell-version": ["45", "46", "47", "48", "49", "50", "50.1"],
+  "version": 1
+}
